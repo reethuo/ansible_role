@@ -1,0 +1,29 @@
+# meta/main.yml
+galaxy_info:
+  author: reethuo
+  description: Your role description
+  company: Your Company (optional)
+  license: MIT (or Apache-2.0, GPL-2.0, etc.)
+  min_ansible_version: 2.9
+  platforms:
+    - name: Ubuntu
+      versions:
+        - focal
+        - jammy
+    - name: EL
+      versions:
+        - 7
+        - 8
+    - name: Debian
+      versions:
+        - buster
+        - bullseye
+  
+  galaxy_tags:
+    - web
+    - nginx
+    - deployment
+
+dependencies: []
+  # - role: username.other_role
+  #   version: 1.0.0
